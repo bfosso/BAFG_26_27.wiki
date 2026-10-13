@@ -11,10 +11,10 @@ Collegati al sito della banca dati Ensembl:
 Noterai che questa banca dati contiene i dati genomici e le relative annotazioni di diversi metazoi, dall'uomo al 
 nematode *C. elegans* (apri il menu a tendina select a species).  
 
-![ensemble_home](https://gitlab.com/bfosso/bafg-2025-2026/-/blob/master/Genome_Browser/ENSEMBL_home.jpg)
+![ensemble_home](https://github.com/bfosso/BAFG_26_27/blob/main/ENSEMBL_home.png)
 
 La banca dati **Ensembl** viene continuamente aggiornata e quindi è opportuno, quando la si consulta, 
-**prendere nota della versione del genoma che stiamo consultando.**  
+**selezionare una versione da consultare e prendere nota della versione del genoma che stiamo consultando.**  
 Cliccando sull’icona corrispondente al genoma umano si accede a una pagina specifica dalla quale è possibile scaricare 
 anche l’intera sequenza in formato FASTA.  
 ![home_human](https://gitlab.com/bfosso/bafg-2025-2026/-/blob/master/Genome_Browser/home_human.jpg)
@@ -43,7 +43,7 @@ La denominazione dei geni presenta enormi problemi di standardizzazione della no
 spesso assegnati nomi diversi in specie diverse e questo accade spesso anche all'interno della stessa specie.  
 Nel caso dei geni umani è stata creata una nomenclatura ufficiale dei geni accessibile attraverso la pagina del 
 consorzio internazionale [**Human Genome Organization (HuGO)**](http://www.genenames.org/).  
-![hugo_home](HUGO.png)
+![hugo_home](https://github.com/bfosso/BAFG_26_27/blob/main/HUGO.png)
 
 Consulta questo sito per ottenere il nome ufficiale del gene cox4, e in particolare, il nome ufficiale associato all'isoforma 1:  
 * Nella barra di ricerca scrivi **cox4**  
@@ -62,14 +62,13 @@ Cliccando su **go** esamina i risultati:
 - Quanti geni vengono trovati?  
 - Quanti pseudogeni?  
 - **Indica qual è l’accession del gene identificato.**  
-Seguendo il link relativo al gene ENSEMBL si ottiene una scheda sul gene in esame nella quale sono riportate diverse informazioni circa:  
+Seguendo il link relativo al gene ENSEMBL potremo scegliere se vedere i risultati nel ***Genome Browser*** o nel ***Feature explorer*** per ottenere ottiene diverse informazioni circa:  
 * la localizzazione del gene; 
-* come pure i riferimenti incrociati ai trascritti e alle proteine.    
-![cox4](COX4I1.jpg)
+* come pure i riferimenti incrociati ai trascritti e alle proteine.
 
 Nella sezione **Summary** sono riportate delle informazioni relative all'annotazione del gene:
 * Name: simbolo ufficiale;  
-* [CCDS](http://www.ensembl.org/info/genome/genebuild/ccds.html):  
+* [CCDS](https://jun2026.archive.ensembl.org/info/genome/genebuild/ccds.html):  
     > L'annotazione di geni sul genoma umano e di topo è fornita da più risorse pubbliche, usando metodi diversi e dando come risultato informazioni simili ma non sempre identiche.   
       Attualmente, le sequenze del genomiche umane e murine sono sufficientemente stabili per iniziare a identificare quelle localizzazioni geniche identiche tra i tre principali browser pubblici del genoma.
       A tal fine, è stato istituito il progetto **Consensus CDS (CCDS)**. Il progetto CCDS è uno sforzo collaborativo per identificare un insieme centrale di regioni codificanti proteine ​​che sono costantemente annotate e di alta qualità. 
@@ -80,7 +79,7 @@ Nella sezione **Summary** sono riportate delle informazioni relative all'annotaz
 * Ensembl version: versione dell'annotazione ENSEMBL;  
 * Other assemblies: altre versioni dell' assembly;  
 * Gene type: tipologia di gene;  
-* Annotation method: metodo di [annotazione](http://www.ensembl.org/info/genome/genebuild/genome_annotation.html.  
+* Annotation method: metodo di [annotazione](http://www.ensembl.org/info/genome/genebuild/genome_annotation.html).  
 
 E', inoltre, possibile osservare una rappresentazione schematica della struttura del gene ed il contesto genomico in cui si trova.    
 Sono rappresentate entrambe le strand (bianco e nero) e al centro il contig genomico in cui si trovano.  
@@ -90,8 +89,7 @@ Relativamente a entrambe le strand è riportata la posizione degli elementi tras
  >>[Curiosità sull'abbreviazione degli amminoacidi e la madre della bioinformatica](https://doi.org/10.1093/bib/bby063) 
 
 Possiamo visualizzare a questo punto l' informazione relativa sia ai trascritti che alle proteine, cliccando sui link corrispondenti. Poi se vogliamo avere indicazioni più dettagliate sulla struttura in esoni ed introni e sulla loro localizzazione, possiamo cliccare sul box 
-a sinistra, dalla pagina relativa al trascritto:  
-![options](options.jpg)
+a sinistra, dalla pagina relativa al trascritto.
 
 * Selezioniamo il trascritto, **ENST00000253452** e usiamo il box laterale per cercare di rispondere alle seguenti domande:  
     * da quanti esoni è costituito il gene?  
@@ -99,29 +97,21 @@ a sinistra, dalla pagina relativa al trascritto:
     * l'introne più lungo?  
     * oltre alle coordinate assolute del gene, degli esoni e degli introni.  
     
-La sezione "Protein Summary" fornisce informazioni circa la struttura proteica, le proprietà chimico fisiche e la presenza di domini funzionali. Scegliamo la prima proteina codificata **ENSP00000253452**.  
+La sezione "Gene Function" o Transcript Function fornisce informazioni circa la struttura proteica, le proprietà chimico fisiche e la presenza di domini funzionali. Scegliamo la prima proteina codificata **ENSP00000253452**.  
 Comparirà una descrizione grafica della proteina e dei domini funzionali o strutturali riconosciuti in essa e una serie di informazioni chimico fisiche.  
-![protein](protein_summary.jpg)
 
-Tornando alla scheda relativa al gene, possiamo anche determinare i geni **ortologhi** (e **paraloghi**) in altri organismi selezionando la voce **"Orthologues"** nel box a sinistra, nella sezione **Comparative Genomics**.    
-Notare che per ciascun organismo corrispondente è mostrato il rapporto quantitativo tra gli ortologhi.  
-![ortologhi](ortologhi.jpg)
 
-Al di sotto è riportata una lista delle specie in cui sono stati identificati dei geni ortogologhi. 
-Nello **“Species set”** è possibile restringere la visualizzazione degli ortologhi ad uno specifico gruppo (ad es. i roditori `Rodents`).  
-Utilizzando il campo “Filter” in alto a destra è possibile ricercare una specie.
+Tornando alla scheda relativa al gene, possiamo anche determinare i geni **ortologhi** (e **paraloghi**) in altri organismi selezionando la voce **"Gene relationship"**. Notare che per ciascun organismo corrispondente è mostrato il rapporto quantitativo tra gli ortologhi.
+
 
 ## Esportazione Sequenze
-Se desideriamo esportare una qualunque sequenza relativa a questo gene (nucleotidica o proteica) dobbiamo selezionare la voce "Sequence" (sulla sinistra sotto il box).  
-Automaticamente la pagina verrà aggiornata e cliccando sull’opzione “Download sequence”, si aprirà una form che consente l'estrazione di varie tipologie di sequenza (gene, regione codificante, regioni non tradotte, etc.) in modo da salvarle sul nostro computer per effettuare ulteriori analisi.  
-Proviamo a salvare la sequenza del gene in formato FASTA, includendo 100 bp a monte e a valle e selezionando solo l’opzione genomic (quindi deselezionare tutti gli altri tipi di sequenza). Visualizzare la sequenza in formato text.
-![download](download_sequence.jpg)
+Se desideriamo esportare una qualunque sequenza relativa a questo gene (nucleotidica o proteica) dobbiamo selezionare la voce "Download" (sotto il box di ogni trascritto).  
+Si aprirà una form che consente l'estrazione di varie tipologie di sequenza (gene, regione codificante, regioni non tradotte, etc.) in modo da salvarle sul nostro computer per effettuare ulteriori analisi. Proviamo a salvare la sequenza del gene in formato FASTA.
 
 ## Analisi del contesto genomico di un gene
-Se clicchiamo sulla scheda **"Location"** possiamo esaminare la sezione **"Region in detail"** e ottenere informazioni sul contesto genomico del gene in esame.  
+Se clicchiamo sulla scheda **"Genome Browser"** possiamo esaminare il locus genomico e ottenere informazioni sul contesto genomico del gene in esame.  
 * Ad esempio, quali sono i geni adiacenti a monte e a valle?  
 * A quale distanza si trovano?  
-* Qual è la composizione in basi?  
 
 ## Esercizi
 ### Esercizio 1
@@ -138,11 +128,7 @@ Cerca questo gene in ENSEMBL, utilizzando il nome ufficiale.
 
 
 
-
-[UCSC](UCSC.md)             
-
-
-[Programma Esercitazioni](../README.md)
+[Programma Esercitazioni](https://github.com/bfosso/BAFG_26_27/wiki/Programma)
 
 
 
