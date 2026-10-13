@@ -25,9 +25,6 @@ Esamina con attenzione le informazioni contenute in questa pagina:
 - Quanti pseudogeni?  
 - Qual è l’attuale lunghezza del genoma?  
 
-Sono disponibili anche due versioni di Ensembl per:  
-*	Piante: [http://plants.ensembl.org/index.html](http://plants.ensembl.org/index.html)   
-*	Procarioti: [http://bacteria.ensembl.org/index.html](http://bacteria.ensembl.org/index.html)  
 
 ## Ricerca in Ensembl mediante parole chiave o coordinate genomiche.
 A questo punto possiamo "*navigare*" nel *genoma umano* per esaminarne una particolare regione.  
@@ -84,9 +81,7 @@ Nella sezione **Summary** sono riportate delle informazioni relative all'annotaz
 E', inoltre, possibile osservare una rappresentazione schematica della struttura del gene ed il contesto genomico in cui si trova.    
 Sono rappresentate entrambe le strand (bianco e nero) e al centro il contig genomico in cui si trovano.  
 Relativamente a entrambe le strand è riportata la posizione degli elementi trascritti ed eventualmente codificanti per proteine.  
-- Utilizzando il menù di configurazione  possiamo selezionare le “track” da visualizzare e gestirne le opzioni di visualizzazione: 
- >ad esempio possiamo includere la rappresentazione relativa alle modificazioni Istoniche: selezioniamo la modifica **H3K27Ac**. 
- >>[Curiosità sull'abbreviazione degli amminoacidi e la madre della bioinformatica](https://doi.org/10.1093/bib/bby063) 
+- Utilizzando il menù di configurazione  possiamo selezionare le “track” da visualizzare e gestirne le opzioni di visualizzazione.
 
 Possiamo visualizzare a questo punto l' informazione relativa sia ai trascritti che alle proteine, cliccando sui link corrispondenti. Poi se vogliamo avere indicazioni più dettagliate sulla struttura in esoni ed introni e sulla loro localizzazione, possiamo cliccare sul box 
 a sinistra, dalla pagina relativa al trascritto.
