@@ -11,13 +11,13 @@ Collegati al sito della banca dati Ensembl:
 Noterai che questa banca dati contiene i dati genomici e le relative annotazioni di diversi metazoi, dall'uomo al 
 nematode *C. elegans* (apri il menu a tendina select a species).  
 
-![ensemble_home](ENSEMBL_home.jpg)
+![ensemble_home](https://gitlab.com/bfosso/bafg-2025-2026/-/blob/master/Genome_Browser/ENSEMBL_home.jpg)
 
 La banca dati **Ensembl** viene continuamente aggiornata e quindi è opportuno, quando la si consulta, 
 **prendere nota della versione del genoma che stiamo consultando.**  
 Cliccando sull’icona corrispondente al genoma umano si accede a una pagina specifica dalla quale è possibile scaricare 
 anche l’intera sequenza in formato FASTA.  
-![home_human](home_human.jpg)
+![home_human](https://gitlab.com/bfosso/bafg-2025-2026/-/blob/master/Genome_Browser/home_human.jpg)
 
 Alcuni dati statistici relativi all'attuale versione (release) del genoma sono accessibili al sito seguente: [http://www.ensembl.org/Homo_sapiens/Info/Annotation](http://www.ensembl.org/Homo_sapiens/Info/Annotation)  
 Esamina con attenzione le informazioni contenute in questa pagina:
