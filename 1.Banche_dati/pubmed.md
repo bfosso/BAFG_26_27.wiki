@@ -7,7 +7,7 @@ raccoglie circa **34 milioni** di lavori (articoli, review, e libri) scientifici
 Oltre all' NCBI, il suo mantenimento, è supportato dalla [**U.S. Library of Medicine**](https://www.ncbi.nlm.nih.gov/pmc/about/intro/).  
 Attualmente, ricerca e raccoglie articoli da oltre **7.600** riviste internazionali a carattere biomedico.  
 Per interrogare questa banca dati, utilizzando il proprio browser (e.g. Safari, Explorer, Chrome, Opera, Firefox…) ci si deve collegare al sito: [https://www.ncbi.nlm.nih.gov/pubmed/](https://www.ncbi.nlm.nih.gov/pubmed/).  
-![pubmed](./pubmed.jpg)
+
 
 La ricerca è effettuata inserendo nella casella *Search* il termine o i termini d' interesse, eventualmente connettendoli con gli operatori logici **AND**, **OR** e **NOT**.  
 Cliccando su Search si ottiene il risultato della ricerca costituito da una serie di citazioni ad articoli che comprendono il titolo del lavoro, il primo autore, la rivista, l'anno di pubblicazione ed il numero identificativo della citazione (***PubMed IDentifier, PMID***).     
