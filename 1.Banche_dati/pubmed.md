@@ -24,6 +24,6 @@ Per combinare precedenti ricerche ed eventualmente restringere l’insieme dei r
 Proviamo ora a svolgere il seguente esercizio:  
 Quanti articoli ha pubblicato il prof. G. `Pesole` nel `2005?
     
-[ENSEMBL](../2.Genome_Browser/Ensembl.md)
+[ENSEMBL](https://github.com/bfosso/BAFG_26_27/wiki/Ensembl)
 
-[Programma Esercitazioni](../README.md)
+[Programma Esercitazioni](https://github.com/bfosso/BAFG_26_27/wiki/Programma)
