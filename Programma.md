@@ -9,13 +9,13 @@
 - [ ] [Allineamento](https://github.com/bfosso/BAFG_26_27/wiki/allineamento)
 
 ### Esercitazione 2
-#### Genome Browser
+#### Genome Browser & BLAST/BLAT per l'analisi genomica
 - [ ] [ENSEMBL](https://github.com/bfosso/BAFG_26_27/wiki/Ensembl)
 - [ ] [Utilizzo di BLAST e BLAT per l'analisi genomica](https://github.com/bfosso/BAFG_26_27/wiki/blast_genomico)
 
 ### Esercitazione 3
-#### BLAST e BLAT per l'analisi genomica & Accesso alle VM
-- [ ] [Accesso al server](BASH/Accesso_al_server.md#accesso-al-server-e-introduzione-al-bash)
+#### Accesso a Galaxy
+- [ ] [Accesso a Galaxy]()
 
 ### Esercitazione 4
 #### Genome Assembly
