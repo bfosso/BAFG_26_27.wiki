@@ -55,8 +55,6 @@ matematica.
 2.	Nel menù a tendina accanto alla casella di ricerca seleziona **Nucleotide**;  
   
 
-![NCBI Home Page](ncbi_home.jpg)
-
 3. Richiedi la sequenza nucleotidica desiderata attraverso l’uso del seguente termine di ricerca: `"cytochrome c oxidase"`;  
     <details><summary></summary>
     <p>
@@ -146,6 +144,6 @@ Esaminando la entry selezionata dovete:
 - Citterich M. et al. Fondamenti di Bioinformatica (Zanichelli Ed.)  
 
 
-[Ricerca bibliografica nella banca dati PubMed ](pubmed.md)                           
+[Ricerca bibliografica nella banca dati PubMed ](https://github.com/bfosso/BAFG_26_27/wiki/pubmed)                           
 
-[Programma Esercitazioni](../README.md)
+[Programma Esercitazioni](https://github.com/bfosso/BAFG_26_27/wiki/Programma)
