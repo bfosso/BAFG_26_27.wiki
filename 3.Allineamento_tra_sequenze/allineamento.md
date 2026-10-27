@@ -155,7 +155,7 @@ sull'analisi di sequenze che condividono il 30% di similarità. La probabilità 
 _B(a,b) = la probabilità di trovare a allineato con b nelle coppie di sequenze selezionate_  
 _C(a,b) = la probabilità di un allineamento casuale tra a e b. Quindi semplicemente è pari alla probabilità di osservare un
 AA nelle sequenze in esame_  
-_k = è una costante che solitamente è pari a $\frac{2}{log2}$_  
+_k = è una costante che solitamente è pari a_ $\frac{2}{\log 2}$  
 
 **NB: questo approccio misura la probabilità di osservare una sostituzione basandosi su osservazioni dirette!!!**  
 
