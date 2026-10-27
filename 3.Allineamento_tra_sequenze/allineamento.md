@@ -263,6 +263,6 @@ Suggerimenti:
 Letture consigliate:    
 - Citterich M. et al. Fondamenti di Bioinformatica (Zanichelli) - Capitolo 5  
 
-[Utilizzo di BLAST e BLAT per l'analisi genomica](blast_genomico.md)                            
+[Utilizzo di BLAST e BLAT per l'analisi genomica](https://github.com/bfosso/BAFG_26_27/wiki/blast_genomico)                            
 
-[Programma Esercitazioni](../README.md)
+[Programma Esercitazioni](https://github.com/bfosso/BAFG_26_27/wiki/Programma)
