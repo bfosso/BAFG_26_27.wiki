@@ -118,7 +118,7 @@ l'allineamento locale. _Questo significa che la collezione di sequenze di riferi
 prima di effettuare la ricerca vera e propria_.  
 _______________
 Prima di procedere con l'algoritmo del BLAST occorre chiarire un altro concetto.  
-![scoring_matrices](Screenshot%202022-11-24%20at%2011.27.50.jpg)  
+![scoring_matrices](https://github.com/bfosso/BAFG_26_27/blob/main/Screenshot%202022-11-24%20at%2011.27.50.jpg)  
 Nell'esempio precedente abbiamo deciso in modo arbitrario di assegnare uno score di +1 in caso di match e uno score di -1 in caso di mismatch.  
 Per essere più precisi avremmo dovuto considerare la probabilità che una specifica lettera potesse essere sostituita da un altra
 tenendo conto di tutte le parole simili presenti le vocabolario (e.g. la probabilità di osservare **e** al posto di **a**).  
@@ -185,7 +185,7 @@ In particolare, BLAST calcola l'**E-value o Expected Value** che corrisponde all
 Per cui più basso è l'**E-value** maggiore sarà l'affidabilità dell'allineamento prodotto.  
 **NB:** il calcolo dell'**E-value** è funzione del numero di sequenze e quindi residui contenuti nella collezione di riferimento.  
 
-![blast_alg](blast_glossary-Image001.jpg)  
+![blast_alg](https://github.com/bfosso/BAFG_26_27/blob/main/blast_glossary-Image001.jpg)  
 [*https://www.ncbi.nlm.nih.gov/books/NBK62051/*](https://www.ncbi.nlm.nih.gov/books/NBK62051/)
 _______
   
@@ -199,7 +199,7 @@ Esistono diverse versioni del BLAST:
 - **PSI-BLAST**: Algoritmo che ricalcola gli score di allineamento interattivamente sulla base dei match osservati :scream:;  
 
 Da qualche anno sono disponibili anche versioni ancora più ottimizzate dell' algoritmo pensate per rispondere a specifiche necessità:  
-![](Screenshot%202021-11-27%20at%2018.50.10.jpg)
+![](https://github.com/bfosso/BAFG_26_27/blob/main/Screenshot%202021-11-27%20at%2018.50.10.jpg)
 
 
 Supponiamo di voler cercare le sequenze simili alla *sub-unità IV della citocromo c ossidasi umana* (Accession Number: **P13073**).  
@@ -209,13 +209,13 @@ Per fare questa ricerca dobbiamo disporre della sequenza sonda in formato FASTA:
 3.	Clicca su **FASTA** (in alto a sinistra);  
 4.	Copia la sequenza aminoacidica in un file di testo;  
 5.	Collegati nuovamente al sito del **BLAST** [https://blast.ncbi.nlm.nih.gov/Blast.cgi](https://blast.ncbi.nlm.nih.gov/Blast.cgi).  
-![blast_home](blast_home.png)
+![blast_home](https://github.com/bfosso/BAFG_26_27/blob/main/blast_home.png)
 6.	Seleziona **Protein BLAST** e nella finestra che si apre incolla la sequenza proteica nella finestra. Lascia le impostazioni di base:   
     -   _Database_: **Non-redundant protein sequences (nr)**  
     -   _Algorithm_: **blastp (protein-protein BLAST)**  
     Premi il bottone *BLAST*.   
     NB: (É anche possibile inserire direttamente l'**Accession Number** invece della sequenza stessa);  
-![blast_result](blast_description.jpg)
+![blast_result](https://github.com/bfosso/BAFG_26_27/blob/main/blast_description.jpg)
 
 7.	E’ possibile visualizzare il risultato dell’analisi BLAST.  
     Nella pagina che si apre possiamo distinguere tre macro sezioni:  
@@ -231,10 +231,10 @@ Per fare questa ricerca dobbiamo disporre della sequenza sonda in formato FASTA:
         * _Per. Ident_: percentuale di indentità tra la sequenza query e quella match;  
         * _Accession_: accession number della sequenza oggetto.  
     Se selezioniamo la modalità di visualizzazione dei risultati **Graphic Summary**, noteremo che il Pannello 1 e 2 rimarranno invariati ma cambierà il 3.  
-![blast_graphic](blast_graphic.jpg)
+![blast_graphic](https://github.com/bfosso/BAFG_26_27/blob/main/blast_graphic.jpg)
     Nel riquadro in alto viene rappresenta la presenza dei domini conservati nella proteina query. Nel riquadro in basso è, invece, rappresento graficamente lo score ottenuto dagli allineamenti.  
     Se si seleziona una delle barre, verrà aperto un pop-up contenente le informazioni generali e il **link** diretto al panello dove sono disponibili gli allineamenti (terza modalità di visualizzazione dei risultati).  
-![blast_align](blast_align.jpg)
+![blast_align](https://github.com/bfosso/BAFG_26_27/blob/main/blast_align.jpg)
     Seguendo i links delle diverse sequenze trovate si viene rimandati alla pagina contenente l‘intera entry. È così possibile ricavare diverse informazioni, tra cui l‘AC delle sequenze nucleotidiche corrispondenti alla sequenza proteica.  
 
 # ESERCIZI DA SVOLGERE
