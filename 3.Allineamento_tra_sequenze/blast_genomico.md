@@ -21,11 +21,11 @@ Per fare questo c’è una variante di BLAST apposita (**tblastn**).
 Virtualmente tutti i **browser genomici** “offrono” un servizio di blast sui diversi genomi, che producono i medesimi risultati.  
 In questa esercitazione utilizzeremo (per motivi puramente estetici e di leggibilità dei risultati) quello disponibile con il **BLAST**, accessibile tramite il “solito” link:  
 [https://blast.ncbi.nlm.nih.gov/Blast.cgi](https://blast.ncbi.nlm.nih.gov/Blast.cgi)  
-![blast_human](blast_human.png)
+![blast_human](https://github.com/bfosso/BAFG_26_27/blob/main/blast_human.png)
 
 Come potete vedere, c’è una sezione dedicata ai genomi completi (o in fase di completamento). Cliccando sul link corrispondente a **human** (attenzione, ciascuna specie linka a una pagina diversa...quindi occorre “centrare” human!) venite portati a questa pagina:  
 Che, appunto vi dice che potete effettuare un BLAST sulle sequenze umane, ristretto a un tipo di sequenza (menù vicino a Database).   
-![human_page](blast_human_page.jpg)
+![human_page](https://github.com/bfosso/BAFG_26_27/blob/main/blast_human_page.jpg)
 
 Potete, inoltre, scegliere quale versione del blast utilizzare (blastn, blastx, tblastn, ecc. ecc.) e, nel caso un cui utilizziate blastn, se volete il **megablast**, che potete selezionare se attendete che la vostra sequenza sia identica (per lo meno, a pezzi, ad una o più regioni del genoma).  
 Tra le altre cose, è possibile selezionare la versione del database in cui effettuare la ricerca, che in questo caso è rappresnetato da diverse versioni del genoma umano o collezioni di mRNA. Se cliccate sul :question: sarà possibile visualizzare una descrizione del database.  
@@ -37,8 +37,8 @@ Infine avviate il blast.
 Quello che il programma farà, è un “blast” del trascritto confrontandolo con il genoma umano (quindi confrontandolo con la sequenza nucelotidica di ciascun cromosoma). 
 La procedura successiva è quella che abbiamo già visto.
  
-![cox](human_cox.jpg)
-![cox_g](human_cox_graphic.jpg)
+![cox](https://github.com/bfosso/BAFG_26_27/blob/main/human_cox.jpg)
+![cox_g](https://github.com/bfosso/BAFG_26_27/blob/main/human_cox_graphic.jpg)
 
 Come si può vedere il programma ha trovato due match (in questo caso, due cromosomi) in cui esistono regioni simili alla sequenza query.    
 Nel pannello **Description** notiamo che abbiamo due match: uno sul cromosoma 14 ed uno sul cromosoma 16.  
@@ -63,7 +63,7 @@ BLAT è disegnato per trovate match tra sequenze lunghe almeno 40nt che condivid
 una ricerca tradotto o a livello aminoacidico ≥ 80%.   
 
 
-![blat](blat.png)
+![blat](https://github.com/bfosso/BAFG_26_27/blob/main/blat.png)
 
 Una volta selezionato il genoma e la versione dell' assembly è possibile condurre la ricerca dopo aver incollato nell'
 apposito riquadro la sequenza nucleotidica o proteica in esame.  
@@ -75,7 +75,6 @@ Potete ricavare le coordinate cromosomiche del gene COX4I1?
 ## ESERCIZIO 1   
 Provate a cercare nel genoma dell’uomo il gene della ferritina “heavy” (FTH1) a partire dal trascritto (NM_002032). 
 Su che cromosoma è localizzato?
-  
-[Connessione al server e introduzione al BASH](../BASH/Accesso_al_server.md)
-[Programma Esercitazioni](../README.md)
+
+[Programma Esercitazioni](https://github.com/bfosso/BAFG_26_27/wiki/Programma)
 
