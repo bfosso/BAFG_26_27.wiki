@@ -48,8 +48,6 @@ AAAAAAAAGGAATTC
 Presenta la riga iniziale che comincia con il simbolo di maggiore “>”, a cui fa seguito un identificativo unico, seguito da una opzionale corta definizione.  
 Le linee a seguire contengono la sequenza amminoacidica o nucleotidica. La sequenza biologica è rappresentata con un alfabeto con un codice a singola lettera per indicare il nucleotide o l’aminoacido (per avere ulteriori informazioni circa il formato FASTA consultare la relativa pagina [Wikipedia](https://en.wikipedia.org/wiki/FASTA_format)).
 
-[Indice](#accesso-al-server)
-
 ## Il formato FASTQ
 Il formato FASTQ è formato testuale utilizzato per annotare le sequenze biologiche nucleotidiche e i quality-score associati con il base-calling.   
 E’ il formato utilizzato per i dati di sequenziamento (per ulteriori informazioni circa il formato FASTQ potete consultare la relativa pagina [Wikipedia](https://en.wikipedia.org/wiki/FASTQ_format)).  
@@ -75,7 +73,7 @@ Nella riga d' intestazione possiamo visualizzare alcune [informazioni tecniche](
 * N: indica se la read è stata filtrata (Y) o meno (N);  
 
 Il **Quality Score** o **Phred Score** è una misura della probabilità che la base letta sia erronea ed è calcolato utilizzando questa formula:  
-![Q](Q.png)  
+![Q](https://github.com/bfosso/BAFG_26_27/blob/main/Q.png)  
 Di fatto maggiore è il **Quality score** minore è la probabilità che la base chiamata sia erronea:  
 
 |  Q  |   P    | Offset | ASCII |
@@ -88,7 +86,7 @@ Di fatto maggiore è il **Quality score** minore è la probabilità che la base 
 
 Conoscendo il quality score associato a ciascuna base delle sequenze ottenute durante il sequenziamento è possibile calcolare l'**Expected Error (EE)**, come:
 
-![EE](EE.png)  
+![EE](https://github.com/bfosso/BAFG_26_27/blob/main/EE.png)  
 Di fatto, l'**EE** è dato dalla sommatoria delle *Probabilità di errore P* osservate. In modo estremamente empirico, data una sequenza stima il numero di basi 
 che ci aspettiamo siano state chiamate in modo erroneo nella sequenza nella sequenza.  
 
@@ -96,14 +94,11 @@ che ci aspettiamo siano state chiamate in modo erroneo nella sequenza nella sequ
   
 A questo scopo utilizzeremo un tool ampiamente utilizzato [`FastQC`](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).  
 Eseguiamo le seguenti operazioni:  
-1. Colleghiamoci al server;   
-2. Attiviamo l' ambiente virtuale che andremo a utilizzare:  
-   `source /opt/miniconda3/bin/activate assembly`
-3. Creiamo una cartella dove scaricheremo i dati per questo tutorial ed eseguiremo le analisi:  
-    `mkdir fastqc_test && cd fastqc_test`
-4. Eseguiamo il FastQC:  
-    `fastqc --noextract  /data/practices_data/genome_assembly/Illumina/DRR328570_1.fastq.gz -o $(pwd)`  
-5. Scarichiamo sui nostri computer i seguenti file il file `s_6_1.fastq.html` sul nostro computer.  
+1. Colleghiamoci a [usegalaxy.eu](https://usegalaxy.eu/) ed effettuiamo il login;   
+2. Creiamo una nuova history che denominiamo _valutazione qualitativa_
+3. Importiamo il dataset da analizzare utilizzando lo strumento _Upload_ per 'ftp://ftp.sra.ebi.ac.uk/vol1/fastq/DRR328/DRR328570/DRR328570.fastq.gz'
+4. Eseguiamo il FastQC
+5. Visualizziamo i risultati.  
 
 Per avere una descrizione dei boxplot potete utilizzare la relativa pagina [Wikipedia](https://en.wikipedia.org/wiki/Box_plot).  
 
