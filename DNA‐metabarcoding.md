@@ -74,7 +74,7 @@ Effettueremo le analisi di questo dataset sull'infrastruttura Galaxy. Per prepar
 
 3. Modifica il nome della history una volta importata in 'bioinf.lab.DNA_metabarcoding'
 
-4. Clicca sull'icona __cappello di laurea__ posto in alto in bianco su sfondo celeste, nella barra di ricerca scrivi 'dada' e scegli il secondo tutorial
+4. Clicca sull'icona _cappello di laurea_ posto in alto in bianco su sfondo celeste, nella barra di ricerca scrivi `dada` e scegli il secondo tutorial
 
 
 ## Denoising
