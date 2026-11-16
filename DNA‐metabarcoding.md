@@ -135,6 +135,8 @@ Al fine di poter comparare i dati ottenuti li dobbiamo **normalizzare**. La proc
 ## Analisi comparativa tra le due condizioni  
 Utilizzeremo [**ANCOM-BC (analysis of composition of microbiomes with bias-correction)**](https://www.nature.com/articles/s41467-020-17041-7) per andare a effettuare una analisi comparativa tra le due tipologie tumorali analizzate.
 
+
+
 ## Letture consigliate    
 - Michael C. Whitlock, Dolph Schluter ANALISI STATISTICA DEI DATI BIOLOGICI - Capitolo 13  
 
