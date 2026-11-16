@@ -3,8 +3,7 @@ Metabarcoding
 - [Introduzione](#introduzione)
 - [Metabarcoding approach](#metabarcoding-approach)
 - [Analisi di dati reali](#analisi-di-dati-reali)
-  - [Preparazione dell'area di lavoro](#preparazione-dellarea-di-lavoro)
-  - [Importazione dei dati](#importazione-dei-dati)
+  - [Analisi su usegalaxy.eu](#analisi-su-usegalaxy.eu)
   - [Denoising](#denoising)
   - [Classificazione tassonomica](#classificazione-tassonomica)
   - [Alpha e Beta Diversità](#alpha-e-beta-diversit)
@@ -135,7 +134,10 @@ Al fine di poter comparare i dati ottenuti li dobbiamo **normalizzare**. La proc
 ## Analisi comparativa tra le due condizioni  
 Utilizzeremo [**ANCOM-BC (analysis of composition of microbiomes with bias-correction)**](https://www.nature.com/articles/s41467-020-17041-7) per andare a effettuare una analisi comparativa tra le due tipologie tumorali analizzate.
 
-
+Cerco il tool [ANCOM-BC](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu/repos/iuc/ancombc/ancombc/1.4.0+galaxy0) ed inserisco le seguenti opzioni:
+- __File containing a phyloseq object *__: Indichiamo l'oggetto Phyloseq
+- __Formula__: `When`
+- __Name of the group variable in the metadata__: `When`
 
 ## Letture consigliate    
 - Michael C. Whitlock, Dolph Schluter ANALISI STATISTICA DEI DATI BIOLOGICI - Capitolo 13  
