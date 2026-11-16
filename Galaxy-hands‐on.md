@@ -98,7 +98,9 @@ Eseguiamo le seguenti operazioni:
 2. Creiamo una nuova history che denominiamo _valutazione qualitativa_
 3. Importiamo il dataset da analizzare utilizzando lo strumento _Upload_ per 'ftp://ftp.sra.ebi.ac.uk/vol1/fastq/DRR328/DRR328570/DRR328570.fastq.gz'
 4. Eseguiamo il FastQC
-5. Visualizziamo i risultati.  
+5. Visualizziamo i risultati.
+
+__L'esecuzione porterà un po' di tempo e possiamo importare la history con i risultati da [qui](https://usegalaxy.eu/u/gdefazio/h/dbba-lab-intro)__
 
 Per avere una descrizione dei boxplot potete utilizzare la relativa pagina [Wikipedia](https://en.wikipedia.org/wiki/Box_plot).  
 
