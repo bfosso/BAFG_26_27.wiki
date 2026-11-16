@@ -98,7 +98,19 @@ Effettueremo le analisi di questo dataset sull'infrastruttura Galaxy. Per prepar
     
        
 
-## Classificazione tassonomica  
+## Classificazione tassonomica
+
+Dal teorema di  Bayes, la probabilità che una sequenza ignota, S, appartenga al genere G è 
+
+$$P(G \mid S) = \frac{P(S \mid G) \times P(G)}{P(S)}$$
+* P(G) è la probabilità a priori di una sequenza di appartenere al genere G
+* P(S) è la probabilità di osservare la sequenza S in qualsiasi genere. 
+
+Questo tipo di classificatori assumono che tutti i generi abbiano eguale probabilità di essere visti da cui consegue la possibilità di ignorare le costanti P(G) e P(S). Queste assunzioni definiscono la natura _naïve_ di questo tipo di classificatori che prendono il nome di _Naïve Bayesian Classifiers_. In definitiva, con queste assunzioni possiamo dire che
+
+$$P(G \mid S) = P(S \mid G)$$
+
+In altre parole la probabilità del genere G data la sequenza S è pari alla probabilità della sequenza S dato il genere G.
 
 ## Alpha e Beta Diversità
 La Diversità è una misura della complessità del sistema che stiamo osservando, in funzione del numero di oggetti e della loro abbondanza relativa.  
