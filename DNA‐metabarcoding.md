@@ -69,9 +69,9 @@ Effettueremo le analisi di questo dataset sull'infrastruttura Galaxy. Per prepar
 
 1. Entra nella tua utenza su [usegalaxy.eu](https://usegalaxy.eu/)
 
-2. Clicca [qui](https://usegalaxy.eu/histories/view?id=11ac94870d0bb33a07dda27dd7526a5d) per aprire ed importare la history che utilizzeremo come base per la nostra esecitazione
+2. Clicca [qui](https://usegalaxy.eu/u/gdefazio/h/dbba-lab-metabarcoding) per aprire ed importare la history che utilizzeremo come base per la nostra esecitazione
 
-3. Modifica il nome della history una volta importata in 'bioinf.lab.DNA_metabarcoding'
+3. Modifica il nome della history una volta importata
 
 4. Clicca sull'icona _cappello di laurea_ posto in alto in bianco su sfondo celeste, nella barra di ricerca scrivi `dada` e scegli il secondo tutorial
 
