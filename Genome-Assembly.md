@@ -44,10 +44,10 @@ In parole semplici, un grafo di de Brujin descrive le sovrapposizioni di stringe
 Nel nostro caso le stringhe dei simboli sono costituite da sequenze di nucleotidi di una determinata lunghezza, dette **k-mer**, dove il **k** indica la lunghezza della parola.  
 I k-mer vengono ottenuti a partire dalle read di sequenziamento. Nella **Figura 3** e **Figura 4** sono mostrati i grafi di de Bruijn generati a partire da due sequenza di 17 nucleotidi suddivise in k-mer lunghi 7 (7mer).  
 In particolare, la Figura 3 rappresenta un grafo per un set di k-mer che non contengono alcuna ripetizione, mentre la Figura 4, rappresenta il un grafo contente un k-mer ripetuto.  
-![kmer](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/kmer7.png?ref_type=heads)  
+![kmer](https://github.com/bfosso/BAFG_26_27/blob/main/kmer7.png)  
 ***FIGURA 3: GRAFO DI DE BRUIJN IN UNA SEQUENZA CHE NON CONTIENE K-MER RIPETUTI.** [REF](HTTP://WWW.HOMOLOG.US/TUTORIALS/INDEX.PHP?P=2.1&S=1)*  
 
-![kmer2](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/kmer7_1.png?ref_type=heads)  
+![kmer2](https://github.com/bfosso/BAFG_26_27/blob/main/multiDBG.jpgkmer7_1.png)  
 ***FIGURA 4: GRAFO DI DE BRUIJN IN UNA SEQUENZA CHE CONTIENE K-MER RIPETUTI.** [REF](HTTP://WWW.HOMOLOG.US/TUTORIALS/INDEX.PHP?P=2.1&S=1)*  
 
 In un grafo di de Bruijn i k-mer rappresentano gli archi che connettono due vertici **V<sub>a</sub>** e **V<sub>b</sub>**, dove **V<sub>a</sub>** sia prefisso di **V<sub>b</sub>** (tolta la prima base) o **V<sub>b</sub>** sia suffisso di **V<sub>a</sub>** (tolta l’ultima base).  
@@ -58,7 +58,7 @@ Per ciascun nodo possiamo definire due proprietà:
 
 Questo ci permette di definire un nodo come **HUB** se il valore di _indegree_ o di _outdegree_ sono **diversi** da 1.  
 Un path (percorso) compreso tra due HUB è definito come ***HUB-path*** o (***h-path***). La lunghezza dell'h-path si calcola considerando il numero di edge coperte.  
-![h-path](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/hub_path.jpg?ref_type=heads)  
+![h-path](https://github.com/bfosso/BAFG_26_27/blob/main/hub_path.jpg)  
 ***FIGURA 5: ESEMPI DI H-PATH. [REF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342519/#s002)***
 
 
@@ -66,9 +66,9 @@ Per la risoluzione del grafo si applica un metodo definito **Percorso Euleriano*
 La presenza di regioni ripetute o errori di sequenziamento rende l'individuazione di un percorso Euleriano più complessa per cui si generalizza la definizione ammettendo percorsi per cui un arco è visitato almeno una volta.  
 Gli esempi riportati nelle figure 3 e 4 mostrano una estrema semplificazione del problema, ma già la presenza di una ripetizione nella figura 4, fa si che la risoluzione del grafo (identificazione della sequenza biologica) diventi più complessa.  
 
-![grafoA](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/grafoB.png?ref_type=heads)  
+![grafoA](https://github.com/bfosso/BAFG_26_27/blob/main/grafoA.png)  
 
-![grafoB](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/grafoB.png?ref_type=heads)  
+![grafoB](https://github.com/bfosso/BAFG_26_27/blob/main/grafoB.png)  
 ***FIGURA 6: ESEMPIO DI GRAFO DI DE BRUIJN COMPLESSO***  
 
 In **Figura 6** è riportato un grafo di de Bruijn più complesso, che mostra delle biforcazioni dovute a polimorfismi e/o errori (nt in rosso) e un bubble (regione rappresentata in grande in 6b). Per esempio la risoluzione del bubble in figura 6b è possibile tenendo conto del coverage dei k-mer, in pratica il numero di volte che uno specifico k-mer è osservato nelle nostre reads.  
@@ -102,12 +102,12 @@ La scelta della lunghezza di K è complessa e riflette alcuni limiti degli appro
 SPAdes applica un processo a 4 stadi:  
 - **Stadio 1**: SPAdes costruisce il grado di de Bruijn utilizzando k-mer di lunghezza multipla in modo da rimuovere il rumore introdotto da read chimeriche e bubble.  
     In particolare, l'utilizzo di k-mer di diversa lunghezza permette di usare quelli più corti per caratterizzare regioni a basso coverage per ridurre la frammentazione e kmer più lunghi per regioni a elevato coverage e risolvere eventuali errori del grafo.  
-    ![multiDBG](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/multiDBG.jpg?ref_type=heads)  
+    ![multiDBG](https://github.com/bfosso/BAFG_26_27/blob/main/multiDBG.jpg)  
     ***FIGURA 7: ESEMPIO DI MULTI-KMER DBG. [REF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342519/#s002)***  
 - **Stadio 2**: calcola la distanza esatta tra 2 k-mer nel genoma.  
     Questo approccio permette di stimare correttamente la distanza tra due k-mer indipendentemente dalla dimensione settata durante la preparazione della libreria. Si basa sul cercare 2 k-mers appartenti a una coppia di reads PE all'interno del grafo costruito durante lo **Stage 1**. Non viene utilizzato tutto il grafo ma solo gli **hub-path**. Quello che si ottiene alla fine sono le _bikmers_ definito come {a,b|d}.  
 - **Stadio 3**: Costruisce il *paired assembly graph*.  
-    ![pe-graph](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/PE-graph.jpg?ref_type=heads)  
+    ![pe-graph](https://github.com/bfosso/BAFG_26_27/blob/main/PE-graph.jpg)  
     ***FIGURA 8: ESEMPIO DI MULTI-KMER DBG. [REF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342519/#s002)***  
 - **Stadio 4**: genera i contig.  
 
@@ -122,7 +122,7 @@ Fondamentalmente sono disponibili approcci basati su:
 Per gli scopi di questa esercitazione utilizzeremo [**flye**](https://www.nature.com/articles/s41587-019-0072-8) per l'assemblaggio di read
 ONT, che si basa sul principio dei Repeat Graph.  
 
-![repeat graph](https://gitlab.com/bfosso/bafg-2024-2025/-/blob/master/Genome_Assembly/flye_repeat_graph.jpg?ref_type=heads)
+![repeat graph](https://github.com/bfosso/BAFG_26_27/blob/main/flye_repeat_graph.jpg)
 ***FIGURA 8: ESEMPIO DI REPEAT GRAPH. [REF](https://doi.org/10.1101/247148)*** 
 
 ## VALUTAZIONE DELL’ASSEMBLAGGIO OTTENUTO
@@ -136,7 +136,7 @@ Per descrivere un assemblaggio possiamo utilizzare:
     Se consideriamo 7 contig ordinati per lunghezza in modo decrescente 10, 10, 20, 30, 50, 70, 120 la dimensione totale del genoma è pari a 310.  
     Metà della lunghezza del genoma è pari a 155, per cui si raggiunge sommando 10 + 10 + 20 + 30 + 50 + 70 = 190. Ne consegue che l’ N50 è pari a 70. 
     Valori auspicabili di N50 sono nell’ordine di decine di Kbp.  
-    ![N50-limitation.png](N50-limitation.png)  
+    ![N50-limitation.png](https://github.com/bfosso/BAFG_26_27/blob/main/N50-limitation.png)  
     ***FIGURA 9: ESEMPIO RELATIVO AL CALCOLO DELL'N50***  
 
 * **L50**: il numero minimo di contig la cui lunghezza è pari a N50.  
@@ -148,21 +148,10 @@ Lo scopo dell'esercitazione è l'assemblaggio del genoma di ***Aspergillus niger
 Utilizzeremo read prodotte con sequenziamento **PacBio** seguendo il tutorial consultabile [qui](https://training.galaxyproject.org/training-material/topics/assembly/tutorials/hifi-assembly/tutorial.html).  
 
 
-
 ### Annotazione funzionale del Genoma
 Una volta assemblato un genoma ed essere giunti alla conclusione che la qualità dell'assemblaggio e soddisfacente, possiamo procedere alla sua **annotazione**.  
 Con **annotazione** di un genoma intendiamo la procedura bioinformatica attraverso la quale identifichiamo i geni, i prodotti di questi geni e cerchiamo di associare una funziona a questi prodotti.  
-In questo caso utilizzeremo un programma chiamato [**PROKKA**](https://academic.oup.com/bioinformatics/article/30/14/2068/2390517). Questo programma utilizza una serie di altri tool per identificare le "feature" le loro coordinate e associare una annotazione funzionale.  
-
-|   Tool   |          Funzione          |
-|:--------:|:--------------------------:|
-| Prodigal |   Coding sequence (CDS)    |
-| RNAmmer  | Ribosomal RNA genes (rRNA) |
-| Aragorn  |     Transfer RNA genes     |  
-| SignalP  |   Signal leader peptides   |
-| Infernal |       Non-coding RNA       |
-
-
+In questo caso utilizzeremo un programma chiamato [**funannotate**](https://zenodo.org/records/4054262). Questo programma utilizza una serie di altri tool per identificare le "feature" le loro coordinate e associare una annotazione funzionale.  
 
 ## Letture consigliate
 \[1\] Joshi NA, Fass JN. (2011). Sickle: A sliding-window, adaptive, quality-based trimming tool for FastQ files 
