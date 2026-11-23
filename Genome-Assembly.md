@@ -6,16 +6,7 @@ GENOME ASSEMBLY
   - [SPAdes](#spades)
 - [APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DELLE LONG READS](#approcci-bioinformatici-per-lassemblaggio-delle-long-reads-repeat-graph)
 - [VALUTAZIONE DELL’ASSEMBLAGGIO OTTENUTO](#valutazione-dellassemblaggio-ottenuto)
-- [SCOPO DELL'ESERCITAZIONE 1](#scopo-dellesercitazione-1)
-    * [Valutazione preliminare della qualità delle sequenze e trimming](#valutazione-preliminare-della-qualit-delle-sequenze-e-trimming)  
-    * [SPAdes](#spades)
-        * [Meccanismo di funzionamento di SPAdes](#meccanismo-di-funzionamento-di-spadeshttpswwwncbinlmnihgovpmcarticlespmc3342519po138889)
-        * [Applicazione di SPAdes](#applicazione-di-spades)
-    * [Annotazione funzionale del Genoma](#annotazione-funzionale-del-genoma)
-- [SCOPO DELL'ESERCITAZIONE 2](#scopo-dellesercitazione-2)
-    * [Assemblaggio di un Genoma Batterico utilizzando Short e Long Reads](#assemblaggio-di-un-genoma-batterico-utilizzando-short-e-long-reads)
-    * [Assemblaggio di un Genoma Batterico utilizzando Long Reads](#assemblaggio-di-un-genoma-batterico-utilizzando-long-reads)
-
+- [SCOPO DELL'ESERCITAZIONE](#scopo-dellesercitazione)
     
 
 ## INTRODUZIONE
