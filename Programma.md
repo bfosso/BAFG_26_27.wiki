@@ -14,20 +14,14 @@
 - [ ] [Utilizzo di BLAST e BLAT per l'analisi genomica](https://github.com/bfosso/BAFG_26_27/wiki/blast_genomico)
 
 ### Esercitazione 3
-#### Accesso a Galaxy
-- [ ] [Accesso a Galaxy]()
+#### Accesso a Galaxy & DNA-metabarcoding
+- [ ] [Accesso a Galaxy](https://github.com/bfosso/BAFG_26_27/wiki/Galaxy-hands%E2%80%90on)
+- [ ] [DNA-metabarcoding](https://github.com/bfosso/BAFG_26_27/wiki/DNA%E2%80%90metabarcoding)
 
 ### Esercitazione 4
 #### Genome Assembly
-- [ ] [Formati di dati](BASH/Accesso_al_server.md#il-formato-fasta)
-- [ ] [Genome Assembly](Genome_Assembly/genome_assembly.md#scopo-dellesercitazione-1)
+- [ ] [Genome Assembly](https://github.com/bfosso/BAFG_26_27/wiki/Genome-Assembly)
 
 ### Esercitazione 5
-#### Microbiome Analysis
-- [ ] [DNA Metabarcoding](Metabarcoding/metabarcoding.md)
-
-### Esercitazione 6
 #### Transcriptome Analysis
-- [ ] [Transcriptome Analysis](Metabarcoding/metabarcoding.md#classificazione-tassonomica-)
-
-
+- [ ] [Transcriptome Analysis]()
