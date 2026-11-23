@@ -2,9 +2,7 @@ GENOME ASSEMBLY
 ====
 
 - [Introduzione](#introduzione)
-- [APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DELLE SHORT READ: I GRAFI DI DE BRUIJN](#approcci-bioinformatici-per-lassemblaggio-delle-short-reads-i-grafi-di-de-bruijn)
-  - [SPAdes](#spades)
-- [APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DELLE LONG READS](#approcci-bioinformatici-per-lassemblaggio-delle-long-reads-repeat-graph)
+- [APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DEI GENOMI](#approcci-bioinformatici-per-lassemblaggio-dei-genomi)
 - [VALUTAZIONE DELL’ASSEMBLAGGIO OTTENUTO](#valutazione-dellassemblaggio-ottenuto)
 - [SCOPO DELL'ESERCITAZIONE](#scopo-dellesercitazione)
     
@@ -29,8 +27,14 @@ ____
 Per questa esercitazione utilizzeremo delle sequenze prodotte utilizzando la tecnologia [PacBio](https://www.pacb.com).  
 ____
 
-## APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DELLE SHORT READS: I GRAFI DI DE BRUIJN
-I programmi che permettono di assemblare le WGS read utilizzano l’approccio basato sulla costruzione e la successiva risoluzione dei [**grafi di de Bruijn**](https://en.wikipedia.org/wiki/De_Bruijn_graph).  
+## APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DEI GENOMI
+I programmi che permettono di assemblare le WGS read utilizzano approcci differenti dipendentemente che si utilizzino short o long-reads. Gli approcci maggiormente utilizzati sono:
+ - de Brujin Graph (per long e short reads);
+ - Repeat Graph (per long reads);
+ - String graph (per short reads). 
+
+### de Brujin Graph
+l’approccio basato sulla costruzione e la successiva risoluzione dei [**grafi di de Bruijn**](https://en.wikipedia.org/wiki/De_Bruijn_graph) è tra i più utilizzati ed i più efficienti principalmente per le short reads.
 In parole semplici, un grafo di de Brujin descrive le sovrapposizioni di stringe di simboli.  
 Nel nostro caso le stringhe dei simboli sono costituite da sequenze di nucleotidi di una determinata lunghezza, dette **k-mer**, dove il **k** indica la lunghezza della parola.  
 I k-mer vengono ottenuti a partire dalle read di sequenziamento. Nella **Figura 3** e **Figura 4** sono mostrati i grafi di de Bruijn generati a partire da due sequenza di 17 nucleotidi suddivise in k-mer lunghi 7 (7mer).  
@@ -81,35 +85,10 @@ I kmer più lunghi permettono di aumentare la specificità (ridurre il rumore du
 ___
 *Parliamo di coverage del kmer (**multiplicità**): non ci si riferisce al numero di volte in cui un singolo nt viene osservato ma al numero di volte in cui uno specifico k-mer è osservato. Come abbiamo precedentemente visto quest’ultima osservazione può essere utilizzata per risolvere le bubble nei grafi di de Bruijn.*
 ___
-[Indice](#genome-assembly)
 
-### SPAdes
-SPAdes è un algoritmo sviluppato per l’assembly dei genomi che utilizza un approccio automatico per definire i grafi di de 
-Bruijn partendo da k-mer di differente lunghezza (i.e 21, 33 e 55).  
-La scelta della lunghezza di K è complessa e riflette alcuni limiti degli approcci di sequenziamento:  
-- **k** corti creano dei grafi più _connessi_ ma falliscono nella definizione dei regioni ricche di ripetizioni;  
-- **k** più lunghi se da una parte aiutano a risolvere piccole ripetizione, dall'altra parte danno vita ad assemblaggi più frammentati perchè falliscono nel trovare sovrapposizioni tra le read, soprattutto nelle regioni a bassa copertura.  
-#### [Meccanismo di funzionamento di SPAdes](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342519/#!po=13.8889)
-SPAdes applica un processo a 4 stadi:  
-- **Stadio 1**: SPAdes costruisce il grado di de Bruijn utilizzando k-mer di lunghezza multipla in modo da rimuovere il rumore introdotto da read chimeriche e bubble.  
-    In particolare, l'utilizzo di k-mer di diversa lunghezza permette di usare quelli più corti per caratterizzare regioni a basso coverage per ridurre la frammentazione e kmer più lunghi per regioni a elevato coverage e risolvere eventuali errori del grafo.  
-    ![multiDBG](https://github.com/bfosso/BAFG_26_27/blob/main/multiDBG.jpg)  
-    ***FIGURA 7: ESEMPIO DI MULTI-KMER DBG. [REF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342519/#s002)***  
-- **Stadio 2**: calcola la distanza esatta tra 2 k-mer nel genoma.  
-    Questo approccio permette di stimare correttamente la distanza tra due k-mer indipendentemente dalla dimensione settata durante la preparazione della libreria. Si basa sul cercare 2 k-mers appartenti a una coppia di reads PE all'interno del grafo costruito durante lo **Stage 1**. Non viene utilizzato tutto il grafo ma solo gli **hub-path**. Quello che si ottiene alla fine sono le _bikmers_ definito come {a,b|d}.  
-- **Stadio 3**: Costruisce il *paired assembly graph*.  
-    ![pe-graph](https://github.com/bfosso/BAFG_26_27/blob/main/PE-graph.jpg)  
-    ***FIGURA 8: ESEMPIO DI MULTI-KMER DBG. [REF](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342519/#s002)***  
-- **Stadio 4**: genera i contig.  
-
-## APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DELLE LONG READS: REPEAT GRAPH
-L'assemblaggio del long reads ci pone dinanzi a problematiche differenti rispetto a quelle delle short reads.  
-A seconda dell'approccio di sequenziamento utilizzato, verranno analizzate sequenze che mostrano un tasso di errore generalmente più elevato rispetto a quello osservato con le short reads. Ciononostante, la disponibilità di sequenze più lunghe rappresenta un vantaggio non trascurabile.  
-Fondamentalmente sono disponibili approcci basati su:
- - de Brujin Graph;
- - Repeat Graph;
- - String graph.  
-
+## Repeat Graph
+L'assemblaggio delle long reads ci pone dinanzi a problematiche differenti rispetto a quelle delle short reads.  
+A seconda dell'approccio di sequenziamento utilizzato, verranno analizzate sequenze che mostrano un tasso di errore generalmente più elevato rispetto a quello osservato con le short reads. Ciononostante, la disponibilità di sequenze più lunghe rappresenta un vantaggio non trascurabile.
 Per gli scopi di questa esercitazione utilizzeremo [**flye**](https://www.nature.com/articles/s41587-019-0072-8) per l'assemblaggio di read
 ONT, che si basa sul principio dei Repeat Graph.  
 
