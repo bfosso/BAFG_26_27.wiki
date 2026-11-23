@@ -33,9 +33,9 @@ Due approcci di sequenziamento e assemblaggio del genoma sono stati sviluppati n
 Il WGS è oggigiorno il principale approccio utilizzato per il sequenziamento dei genomi, soprattutto con l’avvento delle tecnologie di sequenziamento di nuova generazione (**Next Generation Sequencing, NGS** o **High Throughput Sequencing, HTS**).  
 Nel corso dell’ultimo decennio sono state sviluppate diverse tecnologie per il sequenziamento degli acidi nucleici, distinte in tecnologie di seconda e terza generazione (Buermans and den Dunnen, 2014):  
     *	**II generazione**: **Roche 454** (Dismessa nel 2016), **SOLiD** e **Illumina**;  
-    *	**III generazione**: **Pacific Biosciences (PacBIO)** e **Oxford Nanopore Technologies (ONT)**.  
+    *	**III generazione**: **Pacific Biosciences (PacBio)** e **Oxford Nanopore Technologies (ONT)**.  
 ____
-Per questa esercitazione utilizzeremo delle sequenze prodotte utilizzando la tecnologia [Illumina](https://www.illumina.com) e quella [Nanopore](https://nanoporetech.com).  
+Per questa esercitazione utilizzeremo delle sequenze prodotte utilizzando la tecnologia [PacBio](https://www.pacb.com).  
 ____
 
 ## APPROCCI BIOINFORMATICI PER L’ASSEMBLAGGIO DELLE SHORT READS: I GRAFI DI DE BRUIJN
