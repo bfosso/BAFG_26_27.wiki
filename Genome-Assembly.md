@@ -89,8 +89,7 @@ ___
 ## Repeat Graph
 L'assemblaggio delle long reads ci pone dinanzi a problematiche differenti rispetto a quelle delle short reads.  
 A seconda dell'approccio di sequenziamento utilizzato, verranno analizzate sequenze che mostrano un tasso di errore generalmente più elevato rispetto a quello osservato con le short reads. Ciononostante, la disponibilità di sequenze più lunghe rappresenta un vantaggio non trascurabile.
-Per gli scopi di questa esercitazione utilizzeremo [**flye**](https://www.nature.com/articles/s41587-019-0072-8) per l'assemblaggio di read
-ONT, che si basa sul principio dei Repeat Graph.  
+Per gli scopi di questa esercitazione utilizzeremo [**flye**](https://www.nature.com/articles/s41587-019-0072-8) per l'assemblaggio di read PacBio, che si basa sul principio dei Repeat Graph. Sono strutture dove gli archi rappresentano le read e i nodi rappresentano la regione di sovrapposizione tra due read. Gli archi possono essere classificati come _unici_ o _ripetitivi_.
 
 ![repeat graph](https://github.com/bfosso/BAFG_26_27/blob/main/flye_repeat_graph.jpg)
 ***FIGURA 8: ESEMPIO DI REPEAT GRAPH. [REF](https://doi.org/10.1101/247148)*** 
