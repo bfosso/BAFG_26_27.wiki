@@ -114,13 +114,14 @@ Per descrivere un assemblaggio possiamo utilizzare:
     
 ## SCOPO DELL'ESERCITAZIONE
 Lo scopo dell'esercitazione è l'assemblaggio del genoma di ***Aspergillus niger***.  
-Utilizzeremo read prodotte con sequenziamento **PacBio** seguendo il tutorial consultabile [qui](https://training.galaxyproject.org/training-material/topics/assembly/tutorials/hifi-assembly/tutorial.html).  
+Utilizzeremo read prodotte con sequenziamento **PacBio** seguendo il tutorial consultabile [qui](https://training.galaxyproject.org/training-material/topics/assembly/tutorials/hifi-assembly/tutorial.html). 
+Importeremo la history condivisa raggiungibile [qui](https://usegalaxy.eu/u/gdefazio/h/dbba-genome-assembly) 
 
 
 ### Annotazione funzionale del Genoma
 Una volta assemblato un genoma ed essere giunti alla conclusione che la qualità dell'assemblaggio e soddisfacente, possiamo procedere alla sua **annotazione**.  
 Con **annotazione** di un genoma intendiamo la procedura bioinformatica attraverso la quale identifichiamo i geni, i prodotti di questi geni e cerchiamo di associare una funziona a questi prodotti.  
-In questo caso utilizzeremo un programma chiamato [**funannotate**](https://zenodo.org/records/4054262). Questo programma utilizza una serie di altri tool per identificare le "feature" le loro coordinate e associare una annotazione funzionale.  
+ 
 
 ## Letture consigliate
 \[1\] Joshi NA, Fass JN. (2011). Sickle: A sliding-window, adaptive, quality-based trimming tool for FastQ files 
